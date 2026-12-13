@@ -1,0 +1,11 @@
+project: savantenvs/OpenRV
+target: gto_container
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/gto_container/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_gto_container
+    libfuzzer: true
+    timeout: 5

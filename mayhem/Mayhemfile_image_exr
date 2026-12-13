@@ -1,0 +1,11 @@
+project: savantenvs/OpenRV
+target: image_exr
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/image_exr/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_image_exr
+    libfuzzer: true
+    timeout: 5

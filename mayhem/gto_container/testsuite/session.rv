@@ -1,0 +1,38 @@
+GTOa (4)
+
+rv : RVSession (4)
+{
+    session
+    {
+        string viewNode = "defaultSequence"
+        int[2] range = [ [ 1 100 ] ]
+        int[2] region = [ [ 1 100 ] ]
+        float fps = 24
+        int realtime = 0
+    }
+
+    writer
+    {
+        string name = "rvSession.py"
+        string version = "0.5"
+    }
+}
+
+sourceGroup000000_source : RVFileSource (1)
+{
+    media
+    {
+        string movie = [ "/tmp/a.#.exr" "b.wav" ]
+    }
+
+    color
+    {
+        float exposure = 0.5
+        float[3] scale = [ [ 1 1 1 ] ]
+        half h = 1.5
+        byte b = 7
+        short s = 300
+        double d = 0.25
+        bool on = 1
+    }
+}

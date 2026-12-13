@@ -1,0 +1,11 @@
+project: savantenvs/OpenRV
+target: cdl
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cdl/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_cdl
+    libfuzzer: true
+    timeout: 5
